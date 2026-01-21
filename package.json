@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "gh-pages": "^6.3.0",
+    "parcel-bundler": "^1.12.5"
+  },
+  "name": "class-6",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {},
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Vlad567823/class-6.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Vlad567823/class-6/issues"
+  },
+  "homepage": "https://github.com/Vlad567823/class-6#readme"
+}
